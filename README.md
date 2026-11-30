@@ -17,11 +17,15 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-No solutions yet. Create the first one with:
+**Solved: 1** (easy 1, medium 0, hard 0). Solved without hints: 0 of 1.
 
-```bash
-python tools/new_problem.py "Two Sum" --topic arrays-hashing --difficulty easy --url https://leetcode.com/problems/two-sum/
-```
+| Topic | Solved |
+|---|---|
+| arrays-hashing | 1 |
+
+| Date | Problem | Topic | Difficulty | Time | Space | Hints used |
+|---|---|---|---|---|---|---|
+| 2026-11-30 | [Two Sum](problems/arrays-hashing/two_sum.py) | arrays-hashing | easy | O(n) | O(n) | yes |
 <!-- PROGRESS:END -->
 
 ## Quickstart
