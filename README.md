@@ -25,7 +25,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | [Valid Anagram](problems/arrays-hashing/valid_anagram.py) | arrays-hashing | easy | O(?) | O(?) | no |
+| 2026-11-30 | [Valid Anagram](problems/arrays-hashing/valid_anagram.py) | arrays-hashing | easy | O(n) | O(k) | no |
 | 2026-11-30 | [Two Sum](problems/arrays-hashing/two_sum.py) | arrays-hashing | easy | O(n) | O(n) | yes |
 | 2026-11-30 | [Contains Duplicate](problems/arrays-hashing/contains_duplicate.py) | arrays-hashing | easy | O(n) | O(n) | no |
 <!-- PROGRESS:END -->
