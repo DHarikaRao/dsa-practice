@@ -17,15 +17,16 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 1** (easy 1, medium 0, hard 0). Solved without hints: 0 of 1.
+**Solved: 2** (easy 2, medium 0, hard 0). Solved without hints: 1 of 2.
 
 | Topic | Solved |
 |---|---|
-| arrays-hashing | 1 |
+| arrays-hashing | 2 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-11-30 | [Two Sum](problems/arrays-hashing/two_sum.py) | arrays-hashing | easy | O(n) | O(n) | yes |
+| 2026-11-30 | [Contains Duplicate](problems/arrays-hashing/contains_duplicate.py) | arrays-hashing | easy | O(n) | O(n) | no |
 <!-- PROGRESS:END -->
 
 ## Quickstart
