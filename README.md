@@ -17,7 +17,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 5** (easy 3, medium 2, hard 0). Solved without hints: 3 of 5.
+**Solved: 5** (easy 3, medium 2, hard 0). Solved without hints: 2 of 5.
 
 | Topic | Solved |
 |---|---|
@@ -25,7 +25,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
-| 2026-12-01 | [Top K Frequent Elements](problems/arrays-hashing/top_k_frequent_elements.py) | arrays-hashing | medium | O(?) | O(?) | no |
+| 2026-12-01 | [Top K Frequent Elements](problems/arrays-hashing/top_k_frequent_elements.py) | arrays-hashing | medium | O(n) | O(n) | yes |
 | 2026-12-01 | [Group Anagrams](problems/arrays-hashing/group_anagrams.py) | arrays-hashing | medium | O(n * k) | O(n * k) | yes |
 | 2026-11-30 | [Valid Anagram](problems/arrays-hashing/valid_anagram.py) | arrays-hashing | easy | O(n) | O(k) | no |
 | 2026-11-30 | [Two Sum](problems/arrays-hashing/two_sum.py) | arrays-hashing | easy | O(n) | O(n) | yes |
