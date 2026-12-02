@@ -17,18 +17,17 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 10** (easy 4, medium 6, hard 0). Solved without hints: 6 of 10.
+**Solved: 9** (easy 4, medium 5, hard 0). Solved without hints: 5 of 9.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 6 |
-| two-pointers | 4 |
+| two-pointers | 3 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-12-02 | [Valid Palindrome](problems/two-pointers/valid_palindrome.py) | two-pointers | easy | O(n) | O(1) | no |
 | 2026-12-02 | [Two Sum II (sorted input)](problems/two-pointers/two_sum_ii_sorted_input.py) | two-pointers | medium | O(n) | O(1) | no |
-| 2026-12-02 | [3Sum](problems/two-pointers/3sum.py) | two-pointers | medium | O(n^2) | O(1) extra (ignoring the output and the sort) | no |
 | 2026-12-02 | [3Sum](problems/two-pointers/p_3sum.py) | two-pointers | medium | O(n^2) | O(1) extra (ignoring the output and the sort) | no |
 | 2026-12-01 | [Top K Frequent Elements](problems/arrays-hashing/top_k_frequent_elements.py) | arrays-hashing | medium | O(n) | O(n) | yes |
 | 2026-12-01 | [Product of Array Except Self](problems/arrays-hashing/product_of_array_except_self.py) | arrays-hashing | medium | O(n) | O(1) extra (the output list is not counted) | yes |
