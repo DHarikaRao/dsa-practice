@@ -48,4 +48,12 @@ def test_examples():
     # pytest runs every function named test_*.
     assert two_sum_ii_sorted_input([2, 7, 11, 15], 9) == [1, 2]
     assert two_sum_ii_sorted_input([2, 3, 4], 6) == [1, 3]
-    assert
+    assert two_sum_ii_sorted_input([-1, 0], -1) == [1, 2]
+
+
+def test_edge_cases():
+    assert two_sum_ii_sorted_input([3, 3], 6) == [1, 2]                      # duplicates
+    assert two_sum_ii_sorted_input([1, 2, 3, 4, 4, 9, 56, 90], 8) == [4, 5]  # pair of equal values
+    assert two_sum_ii_sorted_input([-3, -1, 0, 2, 4], 1) == [1, 5]           # negatives
+    assert two_sum_ii_sorted_input([1, 2, 3, 4, 5], 9) == [4, 5]             # answer at the far end
+    assert two_sum_ii_sorted_input([5, 25, 75], 100) == [2, 3]               # answer at the end

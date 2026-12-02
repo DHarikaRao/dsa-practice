@@ -17,16 +17,17 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 7** (easy 4, medium 3, hard 0). Solved without hints: 3 of 7.
+**Solved: 8** (easy 4, medium 4, hard 0). Solved without hints: 4 of 8.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 6 |
-| two-pointers | 1 |
+| two-pointers | 2 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-12-02 | [Valid Palindrome](problems/two-pointers/valid_palindrome.py) | two-pointers | easy | O(n) | O(1) | no |
+| 2026-12-02 | [Two Sum II (sorted input)](problems/two-pointers/two_sum_ii_sorted_input.py) | two-pointers | medium | O(n) | O(1) | no |
 | 2026-12-01 | [Top K Frequent Elements](problems/arrays-hashing/top_k_frequent_elements.py) | arrays-hashing | medium | O(n) | O(n) | yes |
 | 2026-12-01 | [Product of Array Except Self](problems/arrays-hashing/product_of_array_except_self.py) | arrays-hashing | medium | O(n) | O(1) extra (the output list is not counted) | yes |
 | 2026-12-01 | [Group Anagrams](problems/arrays-hashing/group_anagrams.py) | arrays-hashing | medium | O(n * k) | O(n * k) | yes |
