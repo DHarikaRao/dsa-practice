@@ -17,15 +17,17 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 11** (easy 5, medium 6, hard 0). Solved without hints: 5 of 11.
+**Solved: 12** (easy 5, medium 7, hard 0). Solved without hints: 5 of 12.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
+| sliding-window | 1 |
 | two-pointers | 4 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-03 | [Longest Substring Without Repeating Characters](problems/sliding-window/longest_substring_without_repeating_characters.py) | sliding-window | medium | O(n) | O(k) | yes |
 | 2026-12-03 | [Container With Most Water](problems/two-pointers/container_with_most_water.py) | two-pointers | medium | O(n) | O(1) | yes |
 | 2026-12-03 | [Best Time to Buy and Sell Stock](problems/arrays-hashing/best_time_to_buy_and_sell_stock.py) | arrays-hashing | easy | O(n) | O(1) | yes |
 | 2026-12-02 | [Valid Palindrome](problems/two-pointers/valid_palindrome.py) | two-pointers | easy | O(n) | O(1) | no |
