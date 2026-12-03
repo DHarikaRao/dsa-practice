@@ -17,16 +17,17 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 10** (easy 4, medium 6, hard 0). Solved without hints: 5 of 10.
+**Solved: 11** (easy 5, medium 6, hard 0). Solved without hints: 5 of 11.
 
 | Topic | Solved |
 |---|---|
-| arrays-hashing | 6 |
+| arrays-hashing | 7 |
 | two-pointers | 4 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-12-03 | [Container With Most Water](problems/two-pointers/container_with_most_water.py) | two-pointers | medium | O(n) | O(1) | yes |
+| 2026-12-03 | [Best Time to Buy and Sell Stock](problems/arrays-hashing/best_time_to_buy_and_sell_stock.py) | arrays-hashing | easy | O(n) | O(1) | yes |
 | 2026-12-02 | [Valid Palindrome](problems/two-pointers/valid_palindrome.py) | two-pointers | easy | O(n) | O(1) | no |
 | 2026-12-02 | [Two Sum II (sorted input)](problems/two-pointers/two_sum_ii_sorted_input.py) | two-pointers | medium | O(n) | O(1) | no |
 | 2026-12-02 | [3Sum](problems/two-pointers/p_3sum.py) | two-pointers | medium | O(n^2) | O(1) extra (ignoring the output and the sort) | no |
