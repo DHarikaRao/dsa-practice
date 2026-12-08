@@ -17,16 +17,18 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 13** (easy 5, medium 8, hard 0). Solved without hints: 5 of 13.
+**Solved: 14** (easy 6, medium 8, hard 0). Solved without hints: 5 of 14.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | sliding-window | 2 |
+| stack | 1 |
 | two-pointers | 4 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-08 | [Valid Parentheses](problems/stack/valid_parentheses.py) | stack | easy | O(n) | O(n) | yes (needed the full solution) |
 | 2026-12-04 | [Longest Repeating Character Replacement](problems/sliding-window/longest_repeating_character_replacement.py) | sliding-window | medium | O(n) | O(1) | yes |
 | 2026-12-03 | [Longest Substring Without Repeating Characters](problems/sliding-window/longest_substring_without_repeating_characters.py) | sliding-window | medium | O(n) | O(k) | yes |
 | 2026-12-03 | [Container With Most Water](problems/two-pointers/container_with_most_water.py) | two-pointers | medium | O(n) | O(1) | yes |
