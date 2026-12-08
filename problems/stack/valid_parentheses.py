@@ -4,7 +4,7 @@ Topic: stack
 Difficulty: easy
 Link: https://leetcode.com/problems/valid-parentheses/
 Date: 2026-12-08
-Hints used: yes (needed the full solution)
+Hints used: yes 
 Time: O(n)
 Space: O(n)
 
