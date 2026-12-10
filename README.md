@@ -17,12 +17,12 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 20** (easy 7, medium 13, hard 0). Solved without hints: 5 of 20.
+**Solved: 21** (easy 7, medium 14, hard 0). Solved without hints: 5 of 21.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
-| binary-search | 4 |
+| binary-search | 5 |
 | sliding-window | 2 |
 | stack | 3 |
 | two-pointers | 4 |
@@ -32,6 +32,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 | 2026-12-10 | [Search in Rotated Sorted Array](problems/binary-search/search_in_rotated_sorted_array.py) | binary-search | medium | O(log n) | O(1) | yes |
 | 2026-12-10 | [Search a 2D Matrix](problems/binary-search/search_a_2d_matrix.py) | binary-search | medium | O(log(rows * cols)) | O(1) | yes |
 | 2026-12-10 | [Koko Eating Bananas](problems/binary-search/koko_eating_bananas.py) | binary-search | medium | O(n log max(piles)) | O(1) | yes |
+| 2026-12-10 | [Find Minimum in Rotated Sorted Array](problems/binary-search/find_minimum_in_rotated_sorted_array.py) | binary-search | medium | O(log n) | O(1) | yes |
 | 2026-12-10 | [Binary Search](problems/binary-search/binary_search.py) | binary-search | easy | O(log n) | O(1) | yes |
 | 2026-12-08 | [Valid Parentheses](problems/stack/valid_parentheses.py) | stack | easy | O(n) | O(n) | yes |
 | 2026-12-08 | [Min Stack](problems/stack/min_stack.py) | stack | medium | O(1) per operation | O(n) | yes |
