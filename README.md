@@ -17,7 +17,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 18** (easy 7, medium 11, hard 0). Solved without hints: 6 of 18.
+**Solved: 18** (easy 7, medium 11, hard 0). Solved without hints: 5 of 18.
 
 | Topic | Solved |
 |---|---|
@@ -29,7 +29,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
-| 2026-12-10 | [Search a 2D Matrix](problems/binary-search/search_a_2d_matrix.py) | binary-search | medium | O(?) | O(?) | no |
+| 2026-12-10 | [Search a 2D Matrix](problems/binary-search/search_a_2d_matrix.py) | binary-search | medium | O(log(rows * cols)) | O(1) | yes |
 | 2026-12-10 | [Binary Search](problems/binary-search/binary_search.py) | binary-search | easy | O(log n) | O(1) | yes |
 | 2026-12-08 | [Valid Parentheses](problems/stack/valid_parentheses.py) | stack | easy | O(n) | O(n) | yes |
 | 2026-12-08 | [Min Stack](problems/stack/min_stack.py) | stack | medium | O(1) per operation | O(n) | yes |
