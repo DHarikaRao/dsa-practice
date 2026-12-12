@@ -17,18 +17,20 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 21** (easy 7, medium 14, hard 0). Solved without hints: 5 of 21.
+**Solved: 22** (easy 8, medium 14, hard 0). Solved without hints: 6 of 22.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
+| linked-list | 1 |
 | sliding-window | 2 |
 | stack | 3 |
 | two-pointers | 4 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-12 | [Reverse Linked List](problems/linked-list/reverse_linked_list.py) | linked-list | easy | O(n) | O(1) iterative, O(n) recursive (call stack) | no |
 | 2026-12-10 | [Search in Rotated Sorted Array](problems/binary-search/search_in_rotated_sorted_array.py) | binary-search | medium | O(log n) | O(1) | yes |
 | 2026-12-10 | [Search a 2D Matrix](problems/binary-search/search_a_2d_matrix.py) | binary-search | medium | O(log(rows * cols)) | O(1) | yes |
 | 2026-12-10 | [Koko Eating Bananas](problems/binary-search/koko_eating_bananas.py) | binary-search | medium | O(n log max(piles)) | O(1) | yes |
