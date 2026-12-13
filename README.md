@@ -17,13 +17,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 26** (easy 10, medium 16, hard 0). Solved without hints: 7 of 26.
+**Solved: 27** (easy 10, medium 17, hard 0). Solved without hints: 7 of 27.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
-| linked-list | 5 |
+| linked-list | 6 |
 | sliding-window | 2 |
 | stack | 3 |
 | two-pointers | 4 |
@@ -31,6 +31,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-12-13 | [Reorder List](problems/linked-list/reorder_list.py) | linked-list | medium | O(n) | O(1) | yes |
+| 2026-12-13 | [LRU Cache](problems/linked-list/lru_cache.py) | linked-list | medium | O(1) per get and put | O(capacity) | yes |
 | 2026-12-12 | [Reverse Linked List](problems/linked-list/reverse_linked_list.py) | linked-list | easy | O(n) | O(1) iterative, O(n) recursive (call stack) | no |
 | 2026-12-12 | [Remove Nth Node From End of List](problems/linked-list/remove_nth_node_from_end_of_list.py) | linked-list | medium | O(L), where L is the length of the list | O(1) | yes |
 | 2026-12-12 | [Merge Two Sorted Lists](problems/linked-list/merge_two_sorted_lists.py) | linked-list | easy | O(n + m) | O(1) | yes |
