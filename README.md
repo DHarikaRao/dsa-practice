@@ -17,13 +17,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 24** (easy 10, medium 14, hard 0). Solved without hints: 7 of 24.
+**Solved: 25** (easy 10, medium 15, hard 0). Solved without hints: 7 of 25.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
-| linked-list | 3 |
+| linked-list | 4 |
 | sliding-window | 2 |
 | stack | 3 |
 | two-pointers | 4 |
@@ -31,6 +31,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-12-12 | [Reverse Linked List](problems/linked-list/reverse_linked_list.py) | linked-list | easy | O(n) | O(1) iterative, O(n) recursive (call stack) | no |
+| 2026-12-12 | [Remove Nth Node From End of List](problems/linked-list/remove_nth_node_from_end_of_list.py) | linked-list | medium | O(L), where L is the length of the list | O(1) | yes |
 | 2026-12-12 | [Merge Two Sorted Lists](problems/linked-list/merge_two_sorted_lists.py) | linked-list | easy | O(n + m) | O(1) | yes |
 | 2026-12-12 | [Linked List Cycle](problems/linked-list/linked_list_cycle.py) | linked-list | easy | O(n) | O(1) | no |
 | 2026-12-10 | [Search in Rotated Sorted Array](problems/binary-search/search_in_rotated_sorted_array.py) | binary-search | medium | O(log n) | O(1) | yes |
