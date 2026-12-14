@@ -17,7 +17,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 29** (easy 12, medium 17, hard 0). Solved without hints: 8 of 29.
+**Solved: 30** (easy 13, medium 17, hard 0). Solved without hints: 9 of 30.
 
 | Topic | Solved |
 |---|---|
@@ -26,11 +26,12 @@ The progress table below is generated from the file headers, so it cannot drift 
 | linked-list | 6 |
 | sliding-window | 2 |
 | stack | 3 |
-| trees | 2 |
+| trees | 3 |
 | two-pointers | 4 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-14 | [Same Tree](problems/trees/same_tree.py) | trees | easy | O(n) | O(h), where h is the height of the tree (recursion stack) | no |
 | 2026-12-14 | [Maximum Depth of Binary Tree](problems/trees/maximum_depth_of_binary_tree.py) | trees | easy | O(n) | O(w), where w is the widest level of the tree | yes |
 | 2026-12-14 | [Invert Binary Tree](problems/trees/invert_binary_tree.py) | trees | easy | O(n) | O(h), where h is the height of the tree (recursion stack) | no |
 | 2026-12-13 | [Reorder List](problems/linked-list/reorder_list.py) | linked-list | medium | O(n) | O(1) | yes |
