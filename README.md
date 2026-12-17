@@ -17,13 +17,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 35** (easy 13, medium 22, hard 0). Solved without hints: 11 of 35.
+**Solved: 36** (easy 13, medium 23, hard 0). Solved without hints: 12 of 36.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
-| graphs | 1 |
+| graphs | 2 |
 | linked-list | 6 |
 | sliding-window | 2 |
 | stack | 3 |
@@ -33,6 +33,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-12-17 | [Number of Islands](problems/graphs/number_of_islands.py) | graphs | medium | O(rows * cols) | O(rows * cols) | no |
+| 2026-12-17 | [Max Area of Island](problems/graphs/max_area_of_island.py) | graphs | medium | O(rows * cols) | O(rows * cols) | no |
 | 2026-12-17 | [Lowest Common Ancestor of a BST](problems/trees/lowest_common_ancestor_of_a_bst.py) | trees | medium | O(h) | O(1) | yes |
 | 2026-12-17 | [Kth Smallest Element in a BST](problems/trees/kth_smallest_element_in_a_bst.py) | trees | medium | O(h + k) | O(h) | no |
 | 2026-12-14 | [Validate Binary Search Tree](problems/trees/validate_binary_search_tree.py) | trees | medium | O(n) | O(h), where h is the height of the tree | yes |
