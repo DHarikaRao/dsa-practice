@@ -17,7 +17,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 33** (easy 13, medium 20, hard 0). Solved without hints: 9 of 33.
+**Solved: 34** (easy 13, medium 21, hard 0). Solved without hints: 10 of 34.
 
 | Topic | Solved |
 |---|---|
@@ -26,12 +26,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 | linked-list | 6 |
 | sliding-window | 2 |
 | stack | 3 |
-| trees | 6 |
+| trees | 7 |
 | two-pointers | 4 |
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
 | 2026-12-17 | [Lowest Common Ancestor of a BST](problems/trees/lowest_common_ancestor_of_a_bst.py) | trees | medium | O(h) | O(1) | yes |
+| 2026-12-17 | [Kth Smallest Element in a BST](problems/trees/kth_smallest_element_in_a_bst.py) | trees | medium | O(h + k) | O(h) | no |
 | 2026-12-14 | [Validate Binary Search Tree](problems/trees/validate_binary_search_tree.py) | trees | medium | O(n) | O(h), where h is the height of the tree | yes |
 | 2026-12-14 | [Same Tree](problems/trees/same_tree.py) | trees | easy | O(n) | O(h), where h is the height of the tree (recursion stack) | no |
 | 2026-12-14 | [Maximum Depth of Binary Tree](problems/trees/maximum_depth_of_binary_tree.py) | trees | easy | O(n) | O(w), where w is the widest level of the tree | yes |
