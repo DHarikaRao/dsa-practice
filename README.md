@@ -17,13 +17,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 37** (easy 13, medium 24, hard 0). Solved without hints: 12 of 37.
+**Solved: 38** (easy 13, medium 25, hard 0). Solved without hints: 12 of 38.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
-| graphs | 3 |
+| graphs | 4 |
 | linked-list | 6 |
 | sliding-window | 2 |
 | stack | 3 |
@@ -32,6 +32,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-18 | [Clone Graph](problems/graphs/clone_graph.py) | graphs | medium | O(nodes + edges) | O(nodes) | yes |
 | 2026-12-17 | [Rotting Oranges](problems/graphs/rotting_oranges.py) | graphs | medium | O(rows * cols) | O(rows * cols) | yes |
 | 2026-12-17 | [Number of Islands](problems/graphs/number_of_islands.py) | graphs | medium | O(rows * cols) | O(rows * cols) | no |
 | 2026-12-17 | [Max Area of Island](problems/graphs/max_area_of_island.py) | graphs | medium | O(rows * cols) | O(rows * cols) | no |
