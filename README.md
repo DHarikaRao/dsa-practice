@@ -17,12 +17,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 40** (easy 13, medium 27, hard 0). Solved without hints: 12 of 40.
+**Solved: 41** (easy 14, medium 27, hard 0). Solved without hints: 13 of 41.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
+| dp | 1 |
 | graphs | 6 |
 | linked-list | 6 |
 | sliding-window | 2 |
@@ -32,6 +33,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-21 | [Climbing Stairs](problems/dp/climbing_stairs.py) | dp | easy | O(n) | O(1) | no |
 | 2026-12-19 | [Pacific Atlantic Water Flow](problems/graphs/pacific_atlantic_water_flow.py) | graphs | medium | O(rows * cols) | O(rows * cols) | yes |
 | 2026-12-18 | [Course Schedule](problems/graphs/course_schedule.py) | graphs | medium | O(courses + prerequisites) | O(courses + prerequisites) | yes |
 | 2026-12-18 | [Clone Graph](problems/graphs/clone_graph.py) | graphs | medium | O(nodes + edges) | O(nodes) | yes |
