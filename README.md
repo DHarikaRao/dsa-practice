@@ -17,13 +17,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 43** (easy 14, medium 29, hard 0). Solved without hints: 15 of 43.
+**Solved: 44** (easy 14, medium 30, hard 0). Solved without hints: 15 of 44.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
-| dp | 3 |
+| dp | 4 |
 | graphs | 6 |
 | linked-list | 6 |
 | sliding-window | 2 |
@@ -33,6 +33,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | [Longest Increasing Subsequence](problems/dp/longest_increasing_subsequence.py) | dp | medium | O(n log n) for the main version, O(n^2) for the DP version | O(n) | yes |
 | 2026-12-21 | [House Robber](problems/dp/house_robber.py) | dp | medium | O(n) | O(1) | no |
 | 2026-12-21 | [Coin Change](problems/dp/coin_change.py) | dp | medium | O(amount * number of coins) | O(amount) | no |
 | 2026-12-21 | [Climbing Stairs](problems/dp/climbing_stairs.py) | dp | easy | O(n) | O(1) | no |
