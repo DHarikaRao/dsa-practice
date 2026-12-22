@@ -17,13 +17,13 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 44** (easy 14, medium 30, hard 0). Solved without hints: 15 of 44.
+**Solved: 45** (easy 14, medium 31, hard 0). Solved without hints: 15 of 45.
 
 | Topic | Solved |
 |---|---|
 | arrays-hashing | 7 |
 | binary-search | 5 |
-| dp | 4 |
+| dp | 5 |
 | graphs | 6 |
 | linked-list | 6 |
 | sliding-window | 2 |
@@ -33,6 +33,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-22 | [Word Break](problems/dp/word_break.py) | dp | medium | O(len(s) * max_word_length) substring checks, at most O(len(s)^2) | O(len(s)) | yes |
 | 2026-12-22 | [Longest Increasing Subsequence](problems/dp/longest_increasing_subsequence.py) | dp | medium | O(n log n) for the main version, O(n^2) for the DP version | O(n) | yes |
 | 2026-12-21 | [House Robber](problems/dp/house_robber.py) | dp | medium | O(n) | O(1) | no |
 | 2026-12-21 | [Coin Change](problems/dp/coin_change.py) | dp | medium | O(amount * number of coins) | O(amount) | no |
