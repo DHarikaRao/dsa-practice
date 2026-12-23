@@ -17,7 +17,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 47** (easy 14, medium 33, hard 0). Solved without hints: 16 of 47.
+**Solved: 48** (easy 14, medium 34, hard 0). Solved without hints: 17 of 48.
 
 | Topic | Solved |
 |---|---|
@@ -26,7 +26,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 | dp | 5 |
 | graphs | 6 |
 | greedy | 1 |
-| intervals | 1 |
+| intervals | 2 |
 | linked-list | 6 |
 | sliding-window | 2 |
 | stack | 3 |
@@ -37,6 +37,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 |---|---|---|---|---|---|---|
 | 2026-12-23 | [Merge Intervals](problems/intervals/merge_intervals.py) | intervals | medium | O(n log n) | O(n) for the result (plus the sort) | yes |
 | 2026-12-23 | [Jump Game](problems/greedy/jump_game.py) | greedy | medium | O(n) | O(1) | no |
+| 2026-12-23 | [Insert Interval](problems/intervals/insert_interval.py) | intervals | medium | O(n) | O(n) for the result | no |
 | 2026-12-22 | [Word Break](problems/dp/word_break.py) | dp | medium | O(len(s) * max_word_length) substring checks, at most O(len(s)^2) | O(len(s)) | yes |
 | 2026-12-22 | [Longest Increasing Subsequence](problems/dp/longest_increasing_subsequence.py) | dp | medium | O(n log n) for the main version, O(n^2) for the DP version | O(n) | yes |
 | 2026-12-21 | [House Robber](problems/dp/house_robber.py) | dp | medium | O(n) | O(1) | no |
