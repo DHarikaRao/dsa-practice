@@ -17,7 +17,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 ## Progress
 
 <!-- PROGRESS:START -->
-**Solved: 49** (easy 14, medium 35, hard 0). Solved without hints: 17 of 49.
+**Solved: 50** (easy 14, medium 36, hard 0). Solved without hints: 17 of 50.
 
 | Topic | Solved |
 |---|---|
@@ -26,7 +26,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 | dp | 5 |
 | graphs | 6 |
 | greedy | 1 |
-| heap | 1 |
+| heap | 2 |
 | intervals | 2 |
 | linked-list | 6 |
 | sliding-window | 2 |
@@ -36,6 +36,7 @@ The progress table below is generated from the file headers, so it cannot drift 
 
 | Date | Problem | Topic | Difficulty | Time | Space | Hints used |
 |---|---|---|---|---|---|---|
+| 2026-12-24 | [Task Scheduler](problems/heap/task_scheduler.py) | heap | medium | O(n) for the formula, O(n log 26) for the heap simulation | O(1) (at most 26 letters) | yes |
 | 2026-12-24 | [Kth Largest Element in an Array](problems/heap/kth_largest_element_in_an_array.py) | heap | medium | O(n log k) | O(k) | yes |
 | 2026-12-23 | [Merge Intervals](problems/intervals/merge_intervals.py) | intervals | medium | O(n log n) | O(n) for the result (plus the sort) | yes |
 | 2026-12-23 | [Jump Game](problems/greedy/jump_game.py) | greedy | medium | O(n) | O(1) | no |
